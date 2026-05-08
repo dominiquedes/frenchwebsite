@@ -1,0 +1,38 @@
+:root {
+  --font-display: 'Cormorant Garamond', 'Georgia', serif;
+  --font-body: 'Source Sans 3', system-ui, sans-serif;
+  --color-bg: #faf8f5;
+  --color-surface: #f3f0ea;
+  --color-text: #2a2a32;
+  --color-heading: #1a1a22;
+  --color-muted: #5c5c68;
+  --color-border: #e2ddd4;
+  --color-accent: #b85c2e;
+  --color-accent-dark: #6b3d24;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+}
